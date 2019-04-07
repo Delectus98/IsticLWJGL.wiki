@@ -2,7 +2,7 @@
 'IsticLWJGL' permet la gestion de:
 1. Fenêtre.
 1. Rendu 2D et 3D.
-1. Utilisation simplifié de shader.
+1. Utilisation simplifiée de shader.
 1. Gestion du clavier/souris/manette de jeu.
 1. Temps
 1. Caméra (2D ou 3D)
