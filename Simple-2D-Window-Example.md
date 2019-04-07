@@ -1,5 +1,6 @@
-public static void main(String[] args) {
-	GLFWWindow window = new RenderWindow(VideoMode.getDesktopMode().width / 10,VideoMode.getDesktopMode().height / 10, "OpenGL", WindowStyle.DEFAULT);
+`public static void main(String[] args) {
+	GLFWWindow window = new RenderWindow(VideoMode.getDesktopMode().width / 10,VideoMode.getDesktopMode().height / 10, "OpenGL", WindowStyle.DEFAULT);`
+`
 	RectangleShape shape = new RectangleShape(10,10, 10,10);
 	shape.setFillColor(Color.Red);
 
@@ -30,10 +31,10 @@ public static void main(String[] args) {
 				shape.move(0,event.scrollY);
 			}
 			if (event.type == Event.Type.MOUSEENTER) {
-				System.out.println("The mouse enter inside the window");
+				System.out.println("Mouse enter inside the window");
 			}
 			if (event.type == Event.Type.MOUSEDROP) {
-				System.out.println("The mouse is dropping files");
+				System.out.println("Mouse is dropping files");
 			}
 			if (event.type == Event.Type.JOYSTICK) {
 				System.out.println("Joystick event");
@@ -59,4 +60,4 @@ public static void main(String[] args) {
 			}
 		}
 	}
-}
+}`
