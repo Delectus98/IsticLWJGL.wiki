@@ -1,4 +1,4 @@
-`
+
 GLFWWindow window = new RenderWindow(VideoMode.getDesktopMode().width / 10,VideoMode.getDesktopMode().height / 10, "OpenGL", WindowStyle.DEFAULT);
 
         RectangleShape shape = new RectangleShape(10,10, 10,10);
@@ -60,4 +60,3 @@ GLFWWindow window = new RenderWindow(VideoMode.getDesktopMode().width / 10,Video
                 }
             }
         }
-`
