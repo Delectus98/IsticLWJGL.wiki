@@ -1,5 +1,6 @@
 # IsticLWJGL
-'IsticLWJGL' simplifie la librairie 'LWJGL' en ajoutant une couche qui abstrait certaines opérations et offre d'autres services qui visent à simplifier l'utilisation de la librairie 'LWJGL' et autre. Le développement s'inspire fortement de la librairie C/C++ SFML. Certaines classes ont été developpé par d'autres développeurs (libre de droit).
+_IsticLWJGL_ simplifie la librairie _LWJGL_ en ajoutant une couche qui abstrait certaines opérations et offre d'autres services qui visent à simplifier l'utilisation de la librairie _LWJGL_ et _autre_. Le développement s'inspire fortement de la librairie _C/C++ SFML_. Certaines classes ont été developpé par d'autres développeurs (libre de droit).
+
 **Globalement la librairie permet:**
 1. La gestion de Fenêtre. (GLFW)
 1. La gestion d'évenements. (GLFW)
