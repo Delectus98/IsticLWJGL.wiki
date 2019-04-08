@@ -1,5 +1,7 @@
 # IsticLWJGL
-_IsticLWJGL_ simplifie la librairie _LWJGL_ en ajoutant une couche qui abstrait certaines opérations et offre d'autres services qui visent à simplifier l'utilisation de la librairie _LWJGL_ et _autre_. Le développement s'inspire fortement de la librairie _C/C++ SFML_. Certaines classes ont été developpé par d'autres développeurs (libre de droit).
+
+## Description
+_IsticLWJGL_ simplifie la librairie _LWJGL 3 Java_ en ajoutant une couche qui abstrait certaines opérations et offre d'autres services qui visent à simplifier l'utilisation de la librairie _LWJGL_ et _autre_. Le développement s'inspire fortement de la librairie _C/C++ SFML_. Certaines classes ont été developpé par d'autres développeurs (libre de droit).
 
 **Globalement la librairie permet:**
 1. La gestion de Fenêtre. (GLFW)
@@ -12,4 +14,7 @@ _IsticLWJGL_ simplifie la librairie _LWJGL_ en ajoutant une couche qui abstrait 
 
 **Prévoie :**
 1. La gestion du réseau UDP et TCP
-1. 
+1. Le gestion des flux audios
+
+## Objectif
+_IsticLWJGL_ a pour premier objectif de simplifier le developpement de mes propres projets (utilisant OpenGL et Java) tout en restant dans la simplicité de la librarie SFML.
