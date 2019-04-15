@@ -10,7 +10,7 @@ _IsticLWJGL_ simplifie la librairie _LWJGL 3 Java_ en ajoutant une couche qui ab
 1. Une utilisation simplifiée de shaders.
 1. La gestion du clavier/souris/manette de jeu.
 1. Une gestion du temps simplifiée.
-1. La gestion de Caméra. (2D ou 3D)
+1. La gestion de Caméras (2D ou 3D) et de Viewports.
 1. L'utilisation de polices d'écritures. (rudimentaire)
 
 **Prévoie :**
