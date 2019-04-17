@@ -15,8 +15,11 @@ _IsticLWJGL_ simplifie la librairie _LWJGL 3 Java_ en ajoutant une couche qui ab
 
 **Prévoie :**
 1. La gestion de plusieurs fenêtres en même temps.
+
+**Modules complémentaires :**
 1. La gestion du réseau UDP et TCP.
-1. Le gestion des flux audios.
+1. La gestion des flux audios.
+1. La gestion d'un Moteur physique.
 
 ## Objectif
 _IsticLWJGL_ a pour premier objectif de simplifier le developpement de mes propres projets (utilisant OpenGL et Java) tout en restant dans la simplicité de la librarie SFML.
