@@ -32,7 +32,7 @@ Vous pouvez comparez deux Time entre eux pour savoir lequel des deux est le plus
 Le temps ne peux pas être negatif mais il peut être rétiré et multiplié.
 
 
-`Time time = Time.zero();`
+`Time time = Time.zero(); // la valeur de temps est de 0` 
 
 `time.add(Time.zero()); // on ajoute rien`
 
