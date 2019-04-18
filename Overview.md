@@ -15,6 +15,8 @@ _IsticLWJGL_ simplifie la librairie _LWJGL 3 Java_ en ajoutant une couche qui ab
 
 **Prévoie :**
 1. La gestion de plusieurs fenêtres en même temps.
+1. La possibilité de charger des images avec d'autre format que PNG. (JPG, BMP, ...)
+1. Un meilleur support pour utiliser les polices d'écritures.
 
 **Modules complémentaires :**
 1. La gestion du réseau UDP et TCP.
