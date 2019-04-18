@@ -4,7 +4,7 @@
 _IsticLWJGL_ fournit une classe Clock qui calcule le temps entre deux périodes.
 Pour obtenir le temps écoulé entre deux périodes il suffit:
 
-* Reinitialiser la montre et prendre à un autre moment dans le code le temps écoulé.
+* Reinitialiser la montre et prendre à un autre moment dans le code le temps écoulé depuis la dernière reinitialisation.
 
 `Clock clk = new Clock();`
 
