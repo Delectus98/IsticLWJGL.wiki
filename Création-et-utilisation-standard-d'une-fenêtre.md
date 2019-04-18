@@ -7,7 +7,10 @@ while ((Event = window.pollEvents()) != null) {
     if (event.type == Event.Type.Close) {
           window.close();
           System.exit(0);
-}
+     } 
+    window.clear(Color.Green);
+    
+    window.display();
 }
 
 }
