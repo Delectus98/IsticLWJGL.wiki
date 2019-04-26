@@ -1,5 +1,3 @@
-# Gestion du Temps
-
 ## Clock
 _IsticLWJGL_ fournit une classe Clock qui calcule le temps entre deux périodes.
 Pour obtenir le temps écoulé entre deux périodes il suffit:
