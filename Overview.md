@@ -14,7 +14,7 @@ _IsticLWJGL_ simplifie la librairie _LWJGL 3 Java_ en ajoutant une couche qui ab
 1. L'utilisation de polices d'écritures. (rudimentaire)
 
 **Prévoie :**
-1. La gestion de plusieurs fenêtres en même temps.
+1. La gestion de plusieurs fenêtres en même temps. [Fonctionnel]
 1. La possibilité de charger des images avec d'autre format que PNG. (JPG, BMP, ...)
 1. Un meilleur support pour utiliser les polices d'écritures.
 
