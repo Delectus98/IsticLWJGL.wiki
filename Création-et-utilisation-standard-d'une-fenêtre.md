@@ -9,6 +9,7 @@ On lui applique le style par défaut (titlebar, resizable).
 * Des évenements et plus précisement de la fermeture de la fenêtre.
 * De l'affichage.
 ```
+    ///fenêtre 500*500 avec le titre "IsticLWJGL"
     GLFWWindow window = new GLFWWindow(new VideoMode(500,500), "IsticLWJGL", WindowStyle.DEFAULT);
 
     RectangleShape shape = new RectangleShape(245,245, 10,10);
