@@ -17,12 +17,12 @@ _IsticLWJGL_ simplifie la librairie _LWJGL 3 Java_ en ajoutant une couche qui ab
 1. La gestion de plusieurs fenêtres en même temps. [Fonctionnel]
 1. La possibilité de charger des images avec d'autre format que PNG. (JPG, BMP, ...)
 1. Un meilleur support pour utiliser les polices d'écritures.
+1. L'amélioration de l'utilisation des ressources graphiques.
 
 **Modules complémentaires :**
 1. La gestion du réseau UDP et TCP.
 1. La gestion des flux audios.
 1. La gestion d'un Moteur physique.
-1. L'amélioration de l'utilisation des ressources graphiques.
 
 ## Objectif
 _IsticLWJGL_ a pour premier objectif de simplifier le developpement de mes propres projets (utilisant OpenGL et Java) tout en restant dans la simplicité de la librarie SFML.
