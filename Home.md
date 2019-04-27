@@ -1,8 +1,8 @@
 # IsticLWJGL wiki!
 
-## Few documentation pages:
-
 * [Overview](https://github.com/Delectus98/IsticLWJGL/wiki/Overview)
+
+## Few documentation pages:
 
 * [First Window](https://github.com/Delectus98/IsticLWJGL/wiki/Cr%C3%A9ation-et-utilisation-standard-d'une-fen%C3%AAtre)
 
