@@ -1,4 +1,4 @@
-Juste après où une fenêtre a été généré on peut commencer a initialisé les ressources comme les Textures et les Shaders.
+Juste après où une fenêtre a été généré on peut commencer à initialiser les ressources comme les Textures et les Shaders. Ceci étant pour l'instant uniquement possible dans les Thread principal.
 
 ```
 GLFWWindow window = ... ; // not null
