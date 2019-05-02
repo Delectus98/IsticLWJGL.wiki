@@ -28,11 +28,11 @@ Shape s2 = ... ;
 // loop
 window2.clear();
 window2.draw(s1);
-window2.draw(s2); //no effect
+window2.draw(s2); //unexpected effect
 window2.display();
 
 window.clear();
-window.draw(s1); //no effect
+window.draw(s1); //unexpected effect
 window.draw(s2); 
 window.display();
 
