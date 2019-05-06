@@ -20,6 +20,14 @@ Par défaut nous n'avons pas besoin de gérer la caméra. Un RenderTarget (GLFWW
 ((Camera2D)GLFWWindow.getCamera()).setCenter(...);
 ```
 
-Si l'on veut appliquer une nouvelle Camera alors le RenderTarget ne la mettre plus a jour correctement si la dimension du Viewport pré-défini change. L'utilisateur doit s'en charger dans la boucle des évenements lorsque le GLFWWindow change de dimension ou lorsque la taille du viewport change.
+Si l'on veut appliquer une nouvelle Camera alors le RenderTarget ne la mettra plus a jour correctement si la dimension du Viewport pré-défini change. L'utilisateur doit s'en charger dans la boucle des évenements lorsque le GLFWWindow change de dimension ou lorsque la taille du viewport change.
+
+```
+camera2d.setDimension((float)window.getWidth(), (float)window.getHeight());
+```
+
+```
+camera3d.setAspectRatio((float) window.getWidth() / (float) window.getHeight());
+```
 
 Si l'on veut appliquer un nouveau Viewport alors le RenderTarget ne la mettre plus a jour correctement si la dimension du RenderTarget pré-défini change. L'utilisateur doit s'en charger dans la boucle des évenements lorsque le GLFWWindow change de dimension.
