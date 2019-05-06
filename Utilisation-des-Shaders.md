@@ -45,7 +45,7 @@ Shader s1 = new Shader(...);
 
 ...
 
-s1 .bind();
+s1.bind();
 
 //afficher vos propres entités
 
