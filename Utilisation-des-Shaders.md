@@ -33,10 +33,19 @@ out vec4 FragColor;
 void main()
 {
     vec4 pixel = texture2D(texture, TexCoord);
-    // assign vertex color to pixel color
-    FragColor = pixel * Color;//vec4(Color, 1.0);
+    FragColor = pixel * Color;
 }
 ```
+
+Pour utiliser le shader:
+
+```
+window.draw(drawable, shader);
+//window.draw(drawable) est la même chose que window.draw(drawable, Shader.getDefaultShader());
+```
+
+
+
 
 Si vous voulez utiliser un shader d'une autre manière pour afficher vos propres entités vous pouvez le faire de la manière suivante:
 
