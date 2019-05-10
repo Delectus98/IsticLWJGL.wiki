@@ -1,12 +1,12 @@
 Par convention les shaders utilisés en interne par les entités graphiques de _IsticLWJGL_ comportent au minimum:
 * Pour le vertex shader:
 ```
-#version 400
+#version 130
 
 
-layout (location = 0) in vec3 VertexPosition;
-layout (location = 1) in vec4 VertexColor;
-layout (location = 2) in vec2 VertexTexCoord;
+in vec3 VertexPosition;
+in vec4 VertexColor;
+in vec2 VertexTexCoord;
 
 uniform mat4 mvp; //matrice Model view projection
 
@@ -21,7 +21,7 @@ void main()
 ```
 * Pour le fragment shader:
 ```
-#version 400
+#version 130
 
 in vec4 Color;
 in vec2 TexCoord;
