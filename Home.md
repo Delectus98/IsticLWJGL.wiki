@@ -2,6 +2,8 @@
 
 * [Overview](https://github.com/Delectus98/IsticLWJGL/wiki/Overview)
 
+* [Prerequisite](https://github.com/Delectus98/IsticLWJGL/wiki/Pré-requis)
+
 ## Few documentation pages:
 
 * [First Window](https://github.com/Delectus98/IsticLWJGL/wiki/Cr%C3%A9ation-et-utilisation-standard-d'une-fen%C3%AAtre)
