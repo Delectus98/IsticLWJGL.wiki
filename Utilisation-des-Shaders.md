@@ -50,7 +50,7 @@ window.draw(drawable, shader);
 Si vous voulez utiliser un shader d'une autre manière pour afficher vos propres entités vous pouvez le faire de la manière suivante:
 
 ```
-Shader s1 = new Shader(...);
+ConstShader s1 = new Shader(...);
 
 ...
 
